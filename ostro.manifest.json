@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "type": "skills",
+  "slug": "solid-typescript-architect",
+  "displayName": "SOLID & OstroJS TypeScript Architect",
+  "version": "1.0.0",
+  "category": "architecture",
+  "tags": [
+    "typescript",
+    "solid",
+    "ostrojs",
+    "architecture",
+    "ioc"
+  ],
+  "publisherTier": "official_default",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Enforces strict SOLID principles, OstroJS ServiceProvider/Facade IoC boundaries, zero-any TypeScript, and modular file line budgets.",
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/solid-typescript-architect#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/solid-typescript-architect/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/solid-typescript-architect.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/solid-typescript-architect"
+  }
+}
